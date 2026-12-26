@@ -20,8 +20,9 @@ Harbor path before a proposal is submitted.
 - **License:** LGPL-3.0. The full Odoo source tree is installed in the image
   at `/usr/lib/python3/dist-packages/odoo`. The task keeps the complete
   upstream tree; it does not remove, replace or disable Odoo modules.
-- **Attribution files:** `third_party/odoo/LICENSE` and
-  `third_party/odoo/COPYRIGHT`.
+- **Attribution files:** `third_party/odoo/LICENSE`,
+  `third_party/odoo/COPYRIGHT` and `third_party/odoo/release.py` (the upstream
+  version/commit metadata file, showing `79f4eb4…`).
 - **Database sidecar:** `postgres:15-alpine@sha256:9b8a3e9df409af98166c2faa940273f65a7a09fe4d5639c12027106aaaf3f8c1`
   (PostgreSQL License; not redistributed in this repository).
 

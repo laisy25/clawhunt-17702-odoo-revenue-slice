@@ -82,6 +82,7 @@ docker compose exec main bash -lc \
 - Documents and task text: CC BY 4.0 (`LICENSE-DOCS.md`).
 - Synthetic data: CC0.
 - Upstream Odoo remains LGPL-3.0 with its own copyright; see
-  `THIRD_PARTY_NOTICES.md` and `third_party/odoo/`.
+  `THIRD_PARTY_NOTICES.md` and `third_party/odoo/` (LICENSE, COPYRIGHT and the
+  upstream `release.py` version/commit metadata).
 - The PostgreSQL image remains under its own license; see
   `THIRD_PARTY_NOTICES.md`.
