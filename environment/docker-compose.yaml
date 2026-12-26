@@ -1,0 +1,30 @@
+services:
+  main:
+    depends_on:
+      db:
+        condition: service_healthy
+    network_mode: "service:db"
+    environment:
+      HOST: 127.0.0.1
+      USER: odoo
+      PASSWORD: odoo
+      PGHOST: 127.0.0.1
+      PGUSER: odoo
+      PGPASSWORD: odoo
+  db:
+    image: postgres:15-alpine
+    network_mode: none
+    environment:
+      POSTGRES_USER: odoo
+      POSTGRES_PASSWORD: odoo
+      POSTGRES_DB: odoo
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U odoo"]
+      interval: 2s
+      timeout: 2s
+      retries: 60
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+volumes:
+  pgdata:

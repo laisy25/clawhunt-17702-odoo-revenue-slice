@@ -1,0 +1,24 @@
+schema_version = "1.4"
+artifacts = []
+
+[task]
+name = "laisy25/odoo-revenue-slice"
+version = "1.0.0"
+description = "Real Odoo 17.0 Community baseline slice: revenue allocation addon with a Postgres sidecar and hidden Odoo test addon."
+authors = [{ name = "laisy25" }]
+keywords = ["finance", "odoo", "revenue", "harbor", "slice"]
+
+[metadata]
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "shared"
+
+[agent]
+timeout_sec = 900.0
+
+[environment]
+build_timeout_sec = 900.0
+cpus = 2
+memory_mb = 3072
+storage_mb = 4096
